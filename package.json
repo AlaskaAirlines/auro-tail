@@ -25,12 +25,12 @@
   },
   "devDependencies": {
     "@alaskaairux/icons": "^5.32.0",
-    "@aurodesignsystem/auro-cli": "^5.7.1",
+    "@aurodesignsystem/auro-cli": "^5.7.2",
     "@aurodesignsystem/auro-config": "^1.3.2",
-    "@aurodesignsystem/auro-hyperlink": "^8.0.8",
-    "@aurodesignsystem/auro-icon": "^9.2.2",
+    "@aurodesignsystem/auro-hyperlink": "^8.0.9",
+    "@aurodesignsystem/auro-icon": "^9.2.3",
     "@aurodesignsystem/auro-library": "^5.14.4",
-    "@aurodesignsystem/design-tokens": "^9.4.3",
+    "@aurodesignsystem/design-tokens": "^9.5.0",
     "@aurodesignsystem/webcorestylesheets": "13.0.0",
     "husky": "^9.1.7"
   },
