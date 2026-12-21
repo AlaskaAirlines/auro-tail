@@ -34,7 +34,7 @@ import styleCss from './styles/auro-tail.scss';
  * ```
  *
  * @summary An airline tail graphic with sizes, links, badges, and grouped layouts for Alaska, Hawaiian, and partner carriers.
- * @slot - Text label shown below the tail when `href` is set. Defaults to "Airline". Shows only at sizes `md` through `2xl`, and never inside an `auro-tail-group`. {@relevantWhen href && size !== 'xs' && size !== 'sm'}
+ * @slot - Text label shown below the tail when `href` is set. Defaults to "Airline". Shows only at sizes `md` through `2xl`, and never inside an `auro-tail-group`. {@relevantWhen href && size !== 'xs' && size !== 'sm'} {@category ui}
  * @csspart container - The circular element that holds the tail graphic.
  * @cssprop --ds-auro-tail-border-width - Width of the border ring around the tail. Groups in `horizontal` layout set it themselves, and `diagonal` groups remove it.
  * @cssprop --ds-auro-tail-border-color - Color of the border ring around the tail. Set it on an `auro-tail-group` to color the borders of both tails in `horizontal` layout.
@@ -58,12 +58,14 @@ export class AuroTail extends LitElement {
       /**
        * Sets the badge to show on the tail, such as `oneworld` for the OneWorld Alliance badge. Shows only at sizes `md` through `2xl`, and never inside an `auro-tail-group`.
        * @relevantWhen size !== 'xs' && size !== 'sm'
+       * @category ui
        */
       badge: { type: String },
 
       /**
        * Sets the URL the tail and its label link to, such as `https://www.alaskaair.com/` (the link's `href`). Applies only at sizes `md` through `2xl`, and never inside an `auro-tail-group`.
        * @relevantWhen size !== 'xs' && size !== 'sm'
+       * @category behavior
        */
       href: { type: String, attribute: 'href' },
 
@@ -71,17 +73,20 @@ export class AuroTail extends LitElement {
        * Sets the tail's size, from `xs` for the smallest to `2xl` for the largest. Use `md` or larger to show an `href` link or a `badge`. Inside an `auro-tail-group`, the group's `size` replaces this value.
        * @type {'xs' | 'sm' | 'md' | 'lg' | 'xl' | '2xl'}
        * @default 'lg'
+       * @category ui
        */
       size: { type: String, reflect: true },
 
       /**
        * Sets the airline whose tail shows, using a tail code from `auro-icon` such as `AS`, `HA`, or `PR`. Shows a default tail when the code is missing or not recognized. Codes aren't case sensitive.
+       * @category ui
        */
       tail: { type: String },
 
       /**
        * Sets the tail's visual style. Use `outline` to outline partner airline tails. Alaska and Hawaiian tails (`AS` and `HA`) never show an outline.
        * @type {'outline'}
+       * @category ui
        */
       variant: { type: String, reflect: true }
     };
