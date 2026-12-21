@@ -18,13 +18,13 @@ Displays an Alaska, Hawaiian, or partner airline tail graphic, so every airline 
 
 ### Properties and attributes
 
-| Properties | Attributes | Modifiers | Type                                          | Default | Relevant when                    | Description                                                                                                                                                                                             |
-| ---------- | ---------- | --------- | --------------------------------------------- | ------- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| badge      | badge      |           | string                                        |         | `size !== "xs' && size !== 'sm"` | Sets the badge to show on the tail, such as `oneworld` for the OneWorld Alliance badge. Shows only at sizes `md` through `2xl`, and never inside an `auro-tail-group`.                                  |
-| href       | href       |           | string                                        |         | `size !== "xs' && size !== 'sm"` | Sets the URL the tail and its label link to, such as `https://www.alaskaair.com/` (the link's `href`). Applies only at sizes `md` through `2xl`, and never inside an `auro-tail-group`.                 |
-| size       | size       |           | `xs` \| `sm` \| `md` \| `lg` \| `xl` \| `2xl` | `lg`    |                                  | Sets the tail's size, from `xs` for the smallest to `2xl` for the largest. Use `md` or larger to show an `href` link or a `badge`. Inside an `auro-tail-group`, the group's `size` replaces this value. |
-| tail       | tail       |           | string                                        |         |                                  | Sets the airline whose tail shows, using a tail code from `auro-icon` such as `AS`, `HA`, or `PR`. Shows a default tail when the code is missing or not recognized. Codes aren't case sensitive.        |
-| variant    | variant    |           | `outline`                                     |         |                                  | Sets the tail's visual style. Use `outline` to outline partner airline tails. Alaska and Hawaiian tails (`AS` and `HA`) never show an outline.                                                          |
+| Properties | Attributes | Modifiers | Type                                          | Default | Category | Relevant when                    | Description                                                                                                                                                                                             |
+| ---------- | ---------- | --------- | --------------------------------------------- | ------- | -------- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| badge      | badge      |           | string                                        |         | ui       | `size !== "xs' && size !== 'sm"` | Sets the badge to show on the tail, such as `oneworld` for the OneWorld Alliance badge. Shows only at sizes `md` through `2xl`, and never inside an `auro-tail-group`.                                  |
+| size       | size       |           | `xs` \| `sm` \| `md` \| `lg` \| `xl` \| `2xl` | `lg`    | ui       |                                  | Sets the tail's size, from `xs` for the smallest to `2xl` for the largest. Use `md` or larger to show an `href` link or a `badge`. Inside an `auro-tail-group`, the group's `size` replaces this value. |
+| tail       | tail       |           | string                                        |         | ui       |                                  | Sets the airline whose tail shows, using a tail code from `auro-icon` such as `AS`, `HA`, or `PR`. Shows a default tail when the code is missing or not recognized. Codes aren't case sensitive.        |
+| variant    | variant    |           | `outline`                                     |         | ui       |                                  | Sets the tail's visual style. Use `outline` to outline partner airline tails. Alaska and Hawaiian tails (`AS` and `HA`) never show an outline.                                                          |
+| href       | href       |           | string                                        |         | behavior | `size !== "xs' && size !== 'sm"` | Sets the URL the tail and its label link to, such as `https://www.alaskaair.com/` (the link's `href`). Applies only at sizes `md` through `2xl`, and never inside an `auro-tail-group`.                 |
 
 ### Methods
 
@@ -34,9 +34,9 @@ Displays an Alaska, Hawaiian, or partner airline tail graphic, so every airline 
 
 ### Slots
 
-| Name      | Description                                                                                                                                               |
-| --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| (default) | Text label shown below the tail when `href` is set. Defaults to "Airline". Shows only at sizes `md` through `2xl`, and never inside an `auro-tail-group`. |
+| Name      | Category | Description                                                                                                                                               |
+| --------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| (default) | ui       | Text label shown below the tail when `href` is set. Defaults to "Airline". Shows only at sizes `md` through `2xl`, and never inside an `auro-tail-group`. |
 
 ### CSS shadow parts
 
@@ -68,10 +68,10 @@ Shows two airline tails together as a pair, either side by side with an overlap 
 
 ### Properties and attributes
 
-| Properties | Attributes | Modifiers | Type                         | Default      | Description                                                                                                                                                                                         |
-| ---------- | ---------- | --------- | ---------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| layout     | layout     |           | `horizontal` \| `diagonal`   | `horizontal` | Sets how the two tails sit together. Use `horizontal` (the default) for tails that overlap side by side, or `diagonal` for tails at opposite corners. Borders show only in the `horizontal` layout. |
-| size       | size       |           | `xs` \| `sm` \| `md` \| `lg` | `lg`         | Sets the size of every `auro-tail` in the group, from `xs` to `lg`. The group's size replaces any `size` set on the tails, and the group shows nothing at other sizes.                              |
+| Properties | Attributes | Modifiers | Type                         | Default      | Category | Description                                                                                                                                                                                         |
+| ---------- | ---------- | --------- | ---------------------------- | ------------ | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| layout     | layout     |           | `horizontal` \| `diagonal`   | `horizontal` | ui       | Sets how the two tails sit together. Use `horizontal` (the default) for tails that overlap side by side, or `diagonal` for tails at opposite corners. Borders show only in the `horizontal` layout. |
+| size       | size       |           | `xs` \| `sm` \| `md` \| `lg` | `lg`         | ui       | Sets the size of every `auro-tail` in the group, from `xs` to `lg`. The group's size replaces any `size` set on the tails, and the group shows nothing at other sizes.                              |
 
 ### Methods
 
@@ -81,10 +81,12 @@ Shows two airline tails together as a pair, either side by side with an overlap 
 
 ### Slots
 
-| Name      | Description                           |
-| --------- | ------------------------------------- |
-| (default) | The two `auro-tail` elements to show. |
+| Name      | Category | Description                           |
+| --------- | -------- | ------------------------------------- |
+| (default) | ui       | The two `auro-tail` elements to show. |
 <!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../docs/pages/examples.md) -->
+<!-- The below content is automatically added from ./../docs/pages/examples.md -->
 
 ## Basic
 
@@ -98,7 +100,6 @@ Shows two airline tails together as a pair, either side by side with an overlap 
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/basic.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-tail tail="AS"&gt;&lt;/auro-tail&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -127,7 +128,6 @@ Display predefined badges such as OneWorld Alliance using the `badge` attribute.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/badges.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/badges.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-tail tail="AS" size="md" badge="oneworld"&gt;&lt;/auro-tail&gt;
 &lt;auro-tail tail="AS" size="lg" badge="oneworld"&gt;&lt;/auro-tail&gt;
 &lt;auro-tail tail="AS" size="xl" badge="oneworld"&gt;&lt;/auro-tail&gt;
@@ -171,7 +171,6 @@ Make tails clickable by adding an `href` attribute. This displays a clickable li
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/href.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/href.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-tail tail="HA" size="md" href="https://hawaiianairlines.com/"&gt;
   &lt;span&gt;Hawaiian Airlines&lt;/span&gt;
 &lt;/auro-tail&gt;
@@ -217,7 +216,6 @@ Certain properties aren't available for all `<auro-tail>` sizes. See the table b
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/sizes.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/sizes.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-tail tail="AS" size="xs"&gt;&lt;/auro-tail&gt;
 &lt;auro-tail tail="AS" size="sm"&gt;&lt;/auro-tail&gt;
 &lt;auro-tail tail="HA" size="md"&gt;&lt;/auro-tail&gt;
@@ -245,7 +243,6 @@ Tail codes aren't case sensitive. The examples use uppercase, such as `AS`.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/tail.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/tail.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-tail tail="AS"&gt;&lt;/auro-tail&gt;
 &lt;auro-tail tail="HA"&gt;&lt;/auro-tail&gt;
 &lt;auro-tail tail="PR"&gt;&lt;/auro-tail&gt;</code></pre>
@@ -272,7 +269,6 @@ When the `tail` attribute is omitted or an unrecognized tail code is provided, `
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/fallback.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/fallback.html -->
-
 <pre class="language-html"><code class="language-html">&lt;!-- No tail attribute: renders the default tail livery --&gt;
 &lt;auro-tail&gt;&lt;/auro-tail&gt;
 &#10;&lt;!-- Invalid tail code: falls back to the default tail livery --&gt;
@@ -303,7 +299,6 @@ Set the `variant` attribute to change the visual style of the tail.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/variant.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/variant.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-tail tail="S7" variant="outline"&gt;&lt;/auro-tail&gt;
 &lt;auro-tail tail="KE" variant="outline"&gt;&lt;/auro-tail&gt;
 &lt;auro-tail tail="AS" variant="outline"&gt;&lt;/auro-tail&gt;
@@ -343,7 +338,6 @@ Set CSS custom properties directly on the `<auro-tail>` element:
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/borders.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/borders.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-tail tail="HA" style="--ds-auro-tail-border-width: 2px"&gt;&lt;/auro-tail&gt;
 &lt;auro-tail tail="AS" style="--ds-auro-tail-border-width: 3px; --ds-auro-tail-border-color: var(--ds-basic-color-brand-primary)"&gt;&lt;/auro-tail&gt;
 &lt;auro-tail tail="HA" style="--ds-auro-tail-border-width: 4px; --ds-auro-tail-border-color: #FF1493"&gt;&lt;/auro-tail&gt;
@@ -403,7 +397,6 @@ Border styling availability varies by layout type (see sections below).
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/group-diagonal.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/group-diagonal.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-tail-group layout="diagonal" size="xs"&gt;
   &lt;auro-tail tail="AS"&gt;&lt;/auro-tail&gt;
   &lt;auro-tail tail="HA"&gt;&lt;/auro-tail&gt;
@@ -452,7 +445,6 @@ Border styling availability varies by layout type (see sections below).
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/group-horizontal.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/group-horizontal.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-tail-group layout="horizontal" size="xs"&gt;
   &lt;auro-tail tail="AS"&gt;&lt;/auro-tail&gt;
   &lt;auro-tail tail="HA"&gt;&lt;/auro-tail&gt;
@@ -501,7 +493,6 @@ Border styling availability varies by layout type (see sections below).
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/group-horizontal-border.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/group-horizontal-border.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-tail-group layout="horizontal" size="sm" style="--ds-auro-tail-border-color: var(--ds-basic-color-brand-secondary-bold)"&gt;
   &lt;auro-tail tail="AS"&gt;&lt;/auro-tail&gt;
   &lt;auro-tail tail="HA"&gt;&lt;/auro-tail&gt;
@@ -527,11 +518,11 @@ The component may be restyled by changing the values of the following token(s).
 
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
 <!-- The below code snippet is automatically added from ./../src/styles/tokens.scss -->
-
 <pre class="language-scss"><code class="language-scss">/* Public API Tokens - Consumer Customizable */
 &#10;:host {
   /* Border tokens */
   --ds-auro-tail-border-color: var(--ds-auro-tail-border-color-default);
   --ds-auro-tail-border-width: var(--ds-auro-tail-border-w-default);
 }</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
 <!-- AURO-GENERATED-CONTENT:END -->
