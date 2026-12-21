@@ -17,13 +17,13 @@ Displays an Alaska, Hawaiian, or partner airline tail graphic, so every airline 
 
 ### Properties and attributes
 
-| Properties | Attributes | Modifiers | Type                                          | Default | Relevant when                    | Description                                                                                                                                                                                             |
-| ---------- | ---------- | --------- | --------------------------------------------- | ------- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| badge      | badge      |           | string                                        |         | `size !== "xs' && size !== 'sm"` | Sets the badge to show on the tail, such as `oneworld` for the OneWorld Alliance badge. Shows only at sizes `md` through `2xl`, and never inside an `auro-tail-group`.                                  |
-| href       | href       |           | string                                        |         | `size !== "xs' && size !== 'sm"` | Sets the URL the tail and its label link to, such as `https://www.alaskaair.com/` (the link's `href`). Applies only at sizes `md` through `2xl`, and never inside an `auro-tail-group`.                 |
-| size       | size       |           | `xs` \| `sm` \| `md` \| `lg` \| `xl` \| `2xl` | `lg`    |                                  | Sets the tail's size, from `xs` for the smallest to `2xl` for the largest. Use `md` or larger to show an `href` link or a `badge`. Inside an `auro-tail-group`, the group's `size` replaces this value. |
-| tail       | tail       |           | string                                        |         |                                  | Sets the airline whose tail shows, using a tail code from `auro-icon` such as `AS`, `HA`, or `PR`. Shows a default tail when the code is missing or not recognized. Codes aren't case sensitive.        |
-| variant    | variant    |           | `outline`                                     |         |                                  | Sets the tail's visual style. Use `outline` to outline partner airline tails. Alaska and Hawaiian tails (`AS` and `HA`) never show an outline.                                                          |
+| Properties | Attributes | Modifiers | Type                                          | Default | Category | Relevant when                    | Description                                                                                                                                                                                             |
+| ---------- | ---------- | --------- | --------------------------------------------- | ------- | -------- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| badge      | badge      |           | string                                        |         | ui       | `size !== "xs' && size !== 'sm"` | Sets the badge to show on the tail, such as `oneworld` for the OneWorld Alliance badge. Shows only at sizes `md` through `2xl`, and never inside an `auro-tail-group`.                                  |
+| size       | size       |           | `xs` \| `sm` \| `md` \| `lg` \| `xl` \| `2xl` | `lg`    | ui       |                                  | Sets the tail's size, from `xs` for the smallest to `2xl` for the largest. Use `md` or larger to show an `href` link or a `badge`. Inside an `auro-tail-group`, the group's `size` replaces this value. |
+| tail       | tail       |           | string                                        |         | ui       |                                  | Sets the airline whose tail shows, using a tail code from `auro-icon` such as `AS`, `HA`, or `PR`. Shows a default tail when the code is missing or not recognized. Codes aren't case sensitive.        |
+| variant    | variant    |           | `outline`                                     |         | ui       |                                  | Sets the tail's visual style. Use `outline` to outline partner airline tails. Alaska and Hawaiian tails (`AS` and `HA`) never show an outline.                                                          |
+| href       | href       |           | string                                        |         | behavior | `size !== "xs' && size !== 'sm"` | Sets the URL the tail and its label link to, such as `https://www.alaskaair.com/` (the link's `href`). Applies only at sizes `md` through `2xl`, and never inside an `auro-tail-group`.                 |
 
 ### Methods
 
@@ -33,9 +33,9 @@ Displays an Alaska, Hawaiian, or partner airline tail graphic, so every airline 
 
 ### Slots
 
-| Name      | Description                                                                                                                                               |
-| --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| (default) | Text label shown below the tail when `href` is set. Defaults to "Airline". Shows only at sizes `md` through `2xl`, and never inside an `auro-tail-group`. |
+| Name      | Category | Description                                                                                                                                               |
+| --------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| (default) | ui       | Text label shown below the tail when `href` is set. Defaults to "Airline". Shows only at sizes `md` through `2xl`, and never inside an `auro-tail-group`. |
 
 ### CSS shadow parts
 
@@ -69,10 +69,10 @@ Shows two airline tails together as a pair, either side by side with an overlap 
 
 ### Properties and attributes
 
-| Properties | Attributes | Modifiers | Type                         | Default      | Description                                                                                                                                                                                         |
-| ---------- | ---------- | --------- | ---------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| layout     | layout     |           | `horizontal` \| `diagonal`   | `horizontal` | Sets how the two tails sit together. Use `horizontal` (the default) for tails that overlap side by side, or `diagonal` for tails at opposite corners. Borders show only in the `horizontal` layout. |
-| size       | size       |           | `xs` \| `sm` \| `md` \| `lg` | `lg`         | Sets the size of every `auro-tail` in the group, from `xs` to `lg`. The group's size replaces any `size` set on the tails, and the group shows nothing at other sizes.                              |
+| Properties | Attributes | Modifiers | Type                         | Default      | Category | Description                                                                                                                                                                                         |
+| ---------- | ---------- | --------- | ---------------------------- | ------------ | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| layout     | layout     |           | `horizontal` \| `diagonal`   | `horizontal` | ui       | Sets how the two tails sit together. Use `horizontal` (the default) for tails that overlap side by side, or `diagonal` for tails at opposite corners. Borders show only in the `horizontal` layout. |
+| size       | size       |           | `xs` \| `sm` \| `md` \| `lg` | `lg`         | ui       | Sets the size of every `auro-tail` in the group, from `xs` to `lg`. The group's size replaces any `size` set on the tails, and the group shows nothing at other sizes.                              |
 
 ### Methods
 
@@ -82,6 +82,6 @@ Shows two airline tails together as a pair, either side by side with an overlap 
 
 ### Slots
 
-| Name      | Description                           |
-| --------- | ------------------------------------- |
-| (default) | The two `auro-tail` elements to show. |
+| Name      | Category | Description                           |
+| --------- | -------- | ------------------------------------- |
+| (default) | ui       | The two `auro-tail` elements to show. |

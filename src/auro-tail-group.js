@@ -25,7 +25,7 @@ import groupStyleCss from './styles/auro-tail-group.scss';
  * ```
  *
  * @summary A pair of airline tails in a horizontal or diagonal layout.
- * @slot - The two `auro-tail` elements to show.
+ * @slot - The two `auro-tail` elements to show. {@category ui}
  * @customElement auro-tail-group
  */
 export class AuroTailGroup extends LitElement {
@@ -47,6 +47,7 @@ export class AuroTailGroup extends LitElement {
        * Sets how the two tails sit together. Use `horizontal` (the default) for tails that overlap side by side, or `diagonal` for tails at opposite corners. Borders show only in the `horizontal` layout.
        * @type {'horizontal' | 'diagonal'}
        * @default 'horizontal'
+       * @category ui
        */
       layout: { type: String, attribute: 'layout', reflect: true },
 
@@ -54,6 +55,7 @@ export class AuroTailGroup extends LitElement {
        * Sets the size of every `auro-tail` in the group, from `xs` to `lg`. The group's size replaces any `size` set on the tails, and the group shows nothing at other sizes.
        * @type {'xs' | 'sm' | 'md' | 'lg'}
        * @default 'lg'
+       * @category ui
        */
       size: { type: String, attribute: 'size', reflect: true }
     };
